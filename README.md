@@ -10,10 +10,9 @@ On the **Releases** page:
 
 | File | What it is |
 |------|------------|
-| `AguzzinoNetLink-Mednafen-Windows-SW24.zip` | Mednafen 1.32.1 with an emulated NetLink modem, the disc and its launchers, for Windows |
-| `AguzzinoNetLink-Mednafen-macOS-SW24.zip` | the same for macOS (Apple Silicon only) |
-| `AguzShareware24.zip` | the disc alone (`.cue` + `.bin`), for a real Saturn or another emulator |
-| `AguzShareware18Taisen.zip` | the SW18 build of the game for two Saturns joined by the link cable (see below) |
+| `AguzzinoNetLink-Mednafen-Windows-SW29.zip` | Mednafen 1.32.1 with an emulated NetLink modem, the disc and its launchers, for Windows |
+| `AguzzinoNetLink-Mednafen-macOS-SW29.zip` | the same for macOS (Apple Silicon only) |
+| `AguzShareware29.zip` | the disc alone (`.cue` + `.bin`), for a real Saturn or another emulator |
 
 ## What you need
 
@@ -27,7 +26,8 @@ inside each package has the details.
 The packages call the Aguzzino team's relay, which is in France. In the game:
 MULTIPLAYER, set PLAY to ON LINE, choose the mode and the map, press START. A
 game starts when 4 players are in, or 30 seconds after the last one arrived.
-A bot joins a game that has a free place, one bot per game at most.
+When the team's bots are running, one joins a game that has a free place, one
+bot per game at most.
 
 Far from Europe, a game is smoother through a relay near its players. The
 `relay` folder of each package has the relay program, its settings and the
@@ -35,20 +35,21 @@ steps to run your own, with bots too (`relay/README.txt`).
 
 ## Two Saturns by the link cable
 
-`AguzShareware18Taisen.zip` is the SW18 build of the game, whose on line modes go through
-the link cable between the rear serial ports of two Saturns instead of the
-NetLink: two players, with no relay, no modem and no PC. Each Saturn needs its
-own copy of the disc. On both: MULTIPLAYER, set PLAY to ON LINE, choose the
-mode and the map, press START, the two within a minute.
+Since SW29 the disc itself plays through the link cable between the rear
+serial ports of two Saturns: two players, with no relay, no modem and no PC.
+Each Saturn needs its own copy of the disc. On both: MULTIPLAYER, set PLAY to
+CABLE, choose the mode and the map, press START, the two within a minute.
+(The older `AguzShareware18Taisen` disc of the SW18 and SW24 releases did the
+same as a separate build.)
 
 **Nobody has tried it on a Saturn yet.** Two emulated Saturns joined by an
 emulated cable played it without a fault; the cable's wiring, the levels and
-the timing of a real console are not checked. Its `README.txt` says what was
-tested. Please tell us how it went in the Issues.
+the timing of a real console are not checked. Please tell us how it went in
+the Issues.
 
 ## Known limits
 
-- On line, everyone needs the same disc: the calling screen says `DISC SW24`.
+- On line, everyone needs the same disc: the calling screen says `DISC SW29`.
 - Nobody can join a game already running.
 - On line, the game has only been played on emulators so far.
 
