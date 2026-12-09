@@ -10,9 +10,9 @@ On the **Releases** page:
 
 | File | What it is |
 |------|------------|
-| `AguzzinoNetLink-Mednafen-Windows-SW32.zip` | Mednafen 1.32.1 with an emulated NetLink modem, the disc and its launchers, for Windows |
-| `AguzzinoNetLink-Mednafen-macOS-SW32.zip` | the same for macOS (Apple Silicon only) |
-| `AguzShareware32.zip` | the disc alone (`.cue` + `.bin`), for a real Saturn or another emulator |
+| `AguzzinoNetLink-Mednafen-Windows-SW33.zip` | Mednafen 1.32.1 with an emulated NetLink modem, the disc and its launchers, for Windows |
+| `AguzzinoNetLink-Mednafen-macOS-SW33.zip` | the same for macOS (Apple Silicon only) |
+| `AguzShareware33.zip` | the disc alone (`.cue` + `.bin`), for a real Saturn or another emulator |
 
 ## What you need
 
@@ -50,7 +50,7 @@ the Issues.
 
 ## Known limits
 
-- On line, everyone needs the same disc: the calling screen says `DISC SW32`.
+- On line, everyone needs the same disc: the calling screen says `DISC SW33`.
 - Nobody can join a game already running.
 - On line, the game has only been played on emulators so far.
 
