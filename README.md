@@ -10,9 +10,9 @@ On the **Releases** page:
 
 | File | What it is |
 |------|------------|
-| `AguzzinoNetLink-Mednafen-Windows-SW33.zip` | Mednafen 1.32.1 with an emulated NetLink modem, the disc and its launchers, for Windows |
-| `AguzzinoNetLink-Mednafen-macOS-SW33.zip` | the same for macOS (Apple Silicon only) |
-| `AguzShareware33.zip` | the disc alone (`.cue` + `.bin`), for a real Saturn or another emulator |
+| `AguzzinoNetLink-Mednafen-Windows-SW34.zip` | Mednafen 1.32.1 with an emulated NetLink modem, the disc and its launchers, for Windows |
+| `AguzzinoNetLink-Mednafen-macOS-SW34.zip` | the same for macOS (Apple Silicon only) |
+| `AguzShareware34.zip` | the disc alone (`.cue` + `.bin`), for a real Saturn or another emulator |
 
 ## What you need
 
@@ -26,13 +26,19 @@ inside each package has the details.
 The packages call the Aguzzino team's relay, which is in France. In the game:
 MULTIPLAYER, set PLAY to ON LINE, choose the mode and the map, press START. A
 game starts when 4 players are in, or 30 seconds after the last one arrived.
-Bots may be waiting too, and anyone can run some: `start_bots` in each package
-starts bot consoles on the relay (`relay/README.txt`, part 5). One bot joins a
+Bots may be waiting too: the team's own are off for now, and anyone can run
+some with `start_bots` in each package (`relay/README.txt`, part 5). One bot joins a
 game that has a free place, one bot per game at most.
 
 Far from Europe, a game is smoother through a relay near its players. The
 `relay` folder of each package has the relay program, its settings and the
 steps to run your own, with bots too (`relay/README.txt`).
+
+## With a 4 MB RAM cartridge
+
+The weapons get extra animation frames (OPTIONS > AGUZZINO OPTIONS > PICTURE).
+This is for the disc alone, on a console with the cartridge or an emulator set
+up with it: the NetLink modem takes the same slot.
 
 ## Two Saturns by the link cable
 
@@ -50,7 +56,7 @@ the Issues.
 
 ## Known limits
 
-- On line, everyone needs the same disc: the calling screen says `DISC SW33`.
+- On line, everyone needs the same disc: the calling screen says `DISC SW34`.
 - Nobody can join a game already running.
 - On line, the game has only been played on emulators so far.
 
@@ -60,4 +66,10 @@ the Issues.
   The NetLink modem emulation is a modification of it under the same licence:
   its source is in the `source` folder of each package.
 - The relay (the `relay` folder) is under the MIT licence (`relay/LICENSE.txt`).
-- Doom is by id Software.
+- Doom is by id Software. This free demo is not endorsed by id Software or SEGA.
+- The engine is based on Lobotomy Software's SlaveDriver (GPL-3.0 or later).
+- Smooth weapons: "Vanilla Doom smooth weapons patch" by Per Kristian Risvik and
+  Simon Howard (CC BY 4.0), modified. Smooth monsters: Smooth Doom MBF21 by
+  Alaux, after Gifty's Smooth Doom, modified.
+- Music rendered with the FluidR3 GM bank by Frank Wen and Toby Smithe (MIT).
+- The `licenses` folder of each download has the full credits and licence texts.
